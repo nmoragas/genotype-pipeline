@@ -14,7 +14,7 @@ Pipeline for genotype data processing: quality control, imputation preparation, 
 - [3 - Workflow](#workflow) - Detailed guide to each stage of the project
 - [4 - Authors](#authors)       
 
- 
+  
 ## 0 - Overview <a name = "over"></a>
 ---
 
